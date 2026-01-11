@@ -1,0 +1,22 @@
+# SAM Angle Measurement System - Dependencies
+
+# Core ML/CV libraries
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Segment Anything Model
+git+https://github.com/facebookresearch/segment-anything.git
+
+# Optional: API framework (for headless operation)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Optional: GUI (if using Tkinter - usually pre-installed)
+# tkinter is part of Python standard library on most systems
+
+# Utilities
+python-dotenv>=1.0.0
